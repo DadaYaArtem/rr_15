@@ -22,6 +22,12 @@ action_find_union
 => nrel_main_idtf: [действие: объединить сети партнёров] (* <- lang_ru;; *);
 <= nrel_inclusion: concept_information_action;;
 
+action_find_unique_partners
+<- sc_node_class;
+=> nrel_main_idtf: [действие: найти уникальных партнёров] (* <- lang_ru;; *);
+=> nrel_main_idtf: [action: find unique partners] (* <- lang_en;; *);
+<= nrel_inclusion: concept_information_action;;
+
 company_Alpha
 <- concept_company;
 => nrel_main_idtf: [Компания Альфа] (* <- lang_ru;; *);;
